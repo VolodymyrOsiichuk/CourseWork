@@ -1,11 +1,30 @@
 {
   "version": 3,
   "targets": {
-    "net9.0": {}
+    "net9.0": {
+      "NewsAggregator.Domain/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v9.0",
+        "compile": {
+          "bin/placeholder/NewsAggregator.Domain.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/NewsAggregator.Domain.dll": {}
+        }
+      }
+    }
   },
-  "libraries": {},
+  "libraries": {
+    "NewsAggregator.Domain/1.0.0": {
+      "type": "project",
+      "path": "../NewsAggregator.Domain/NewsAggregator.Domain.csproj",
+      "msbuildProject": "../NewsAggregator.Domain/NewsAggregator.Domain.csproj"
+    }
+  },
   "projectFileDependencyGroups": {
-    "net9.0": []
+    "net9.0": [
+      "NewsAggregator.Domain >= 1.0.0"
+    ]
   },
   "packageFolders": {
     "C:\\Users\\ruslan\\.nuget\\packages\\": {}
@@ -13,11 +32,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\ruslan\\Documents\\домашка\\ОсійчукВолодимир\\NewsAggregator.Application\\NewsAggregator.Application.csproj",
+      "projectUniqueName": "C:\\Users\\ruslan\\Documents\\домашка\\ОсійчукВолодимир\\NewsAggregator\\NewsAggregator.Application\\NewsAggregator.Application.csproj",
       "projectName": "NewsAggregator.Application",
-      "projectPath": "C:\\Users\\ruslan\\Documents\\домашка\\ОсійчукВолодимир\\NewsAggregator.Application\\NewsAggregator.Application.csproj",
+      "projectPath": "C:\\Users\\ruslan\\Documents\\домашка\\ОсійчукВолодимир\\NewsAggregator\\NewsAggregator.Application\\NewsAggregator.Application.csproj",
       "packagesPath": "C:\\Users\\ruslan\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\ruslan\\Documents\\домашка\\ОсійчукВолодимир\\NewsAggregator.Application\\obj\\",
+      "outputPath": "C:\\Users\\ruslan\\Documents\\домашка\\ОсійчукВолодимир\\NewsAggregator\\NewsAggregator.Application\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\ruslan\\AppData\\Roaming\\NuGet\\NuGet.Config",
@@ -34,7 +53,11 @@
       "frameworks": {
         "net9.0": {
           "targetAlias": "net9.0",
-          "projectReferences": {}
+          "projectReferences": {
+            "C:\\Users\\ruslan\\Documents\\домашка\\ОсійчукВолодимир\\NewsAggregator\\NewsAggregator.Domain\\NewsAggregator.Domain.csproj": {
+              "projectPath": "C:\\Users\\ruslan\\Documents\\домашка\\ОсійчукВолодимир\\NewsAggregator\\NewsAggregator.Domain\\NewsAggregator.Domain.csproj"
+            }
+          }
         }
       },
       "warningProperties": {

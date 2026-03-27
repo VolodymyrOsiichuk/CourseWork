@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\ruslan\\Documents\\домашка\\ОсійчукВолодимир\\NewsAggregator.Api\\NewsAggregator.Api.csproj": {}
+    "C:\\Users\\ruslan\\Documents\\домашка\\ОсійчукВолодимир\\NewsAggregator\\NewsAggregator.Api\\NewsAggregator.Api.csproj": {}
   },
   "projects": {
-    "C:\\Users\\ruslan\\Documents\\домашка\\ОсійчукВолодимир\\NewsAggregator.Api\\NewsAggregator.Api.csproj": {
+    "C:\\Users\\ruslan\\Documents\\домашка\\ОсійчукВолодимир\\NewsAggregator\\NewsAggregator.Api\\NewsAggregator.Api.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\ruslan\\Documents\\домашка\\ОсійчукВолодимир\\NewsAggregator.Api\\NewsAggregator.Api.csproj",
+        "projectUniqueName": "C:\\Users\\ruslan\\Documents\\домашка\\ОсійчукВолодимир\\NewsAggregator\\NewsAggregator.Api\\NewsAggregator.Api.csproj",
         "projectName": "NewsAggregator.Api",
-        "projectPath": "C:\\Users\\ruslan\\Documents\\домашка\\ОсійчукВолодимир\\NewsAggregator.Api\\NewsAggregator.Api.csproj",
+        "projectPath": "C:\\Users\\ruslan\\Documents\\домашка\\ОсійчукВолодимир\\NewsAggregator\\NewsAggregator.Api\\NewsAggregator.Api.csproj",
         "packagesPath": "C:\\Users\\ruslan\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\ruslan\\Documents\\домашка\\ОсійчукВолодимир\\NewsAggregator.Api\\obj\\",
+        "outputPath": "C:\\Users\\ruslan\\Documents\\домашка\\ОсійчукВолодимир\\NewsAggregator\\NewsAggregator.Api\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\ruslan\\AppData\\Roaming\\NuGet\\NuGet.Config",
@@ -28,7 +28,14 @@
         "frameworks": {
           "net9.0": {
             "targetAlias": "net9.0",
-            "projectReferences": {}
+            "projectReferences": {
+              "C:\\Users\\ruslan\\Documents\\домашка\\ОсійчукВолодимир\\NewsAggregator\\NewsAggregator.Application\\NewsAggregator.Application.csproj": {
+                "projectPath": "C:\\Users\\ruslan\\Documents\\домашка\\ОсійчукВолодимир\\NewsAggregator\\NewsAggregator.Application\\NewsAggregator.Application.csproj"
+              },
+              "C:\\Users\\ruslan\\Documents\\домашка\\ОсійчукВолодимир\\NewsAggregator\\NewsAggregator.Infrastructure\\NewsAggregator.Infrastructure.csproj": {
+                "projectPath": "C:\\Users\\ruslan\\Documents\\домашка\\ОсійчукВолодимир\\NewsAggregator\\NewsAggregator.Infrastructure\\NewsAggregator.Infrastructure.csproj"
+              }
+            }
           }
         },
         "warningProperties": {
@@ -67,6 +74,203 @@
             "Microsoft.AspNetCore.App": {
               "privateAssets": "none"
             },
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.304/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\ruslan\\Documents\\домашка\\ОсійчукВолодимир\\NewsAggregator\\NewsAggregator.Application\\NewsAggregator.Application.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\ruslan\\Documents\\домашка\\ОсійчукВолодимир\\NewsAggregator\\NewsAggregator.Application\\NewsAggregator.Application.csproj",
+        "projectName": "NewsAggregator.Application",
+        "projectPath": "C:\\Users\\ruslan\\Documents\\домашка\\ОсійчукВолодимир\\NewsAggregator\\NewsAggregator.Application\\NewsAggregator.Application.csproj",
+        "packagesPath": "C:\\Users\\ruslan\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\ruslan\\Documents\\домашка\\ОсійчукВолодимир\\NewsAggregator\\NewsAggregator.Application\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\ruslan\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {
+              "C:\\Users\\ruslan\\Documents\\домашка\\ОсійчукВолодимир\\NewsAggregator\\NewsAggregator.Domain\\NewsAggregator.Domain.csproj": {
+                "projectPath": "C:\\Users\\ruslan\\Documents\\домашка\\ОсійчукВолодимир\\NewsAggregator\\NewsAggregator.Domain\\NewsAggregator.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.304/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\ruslan\\Documents\\домашка\\ОсійчукВолодимир\\NewsAggregator\\NewsAggregator.Domain\\NewsAggregator.Domain.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\ruslan\\Documents\\домашка\\ОсійчукВолодимир\\NewsAggregator\\NewsAggregator.Domain\\NewsAggregator.Domain.csproj",
+        "projectName": "NewsAggregator.Domain",
+        "projectPath": "C:\\Users\\ruslan\\Documents\\домашка\\ОсійчукВолодимир\\NewsAggregator\\NewsAggregator.Domain\\NewsAggregator.Domain.csproj",
+        "packagesPath": "C:\\Users\\ruslan\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\ruslan\\Documents\\домашка\\ОсійчукВолодимир\\NewsAggregator\\NewsAggregator.Domain\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\ruslan\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.304/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "C:\\Users\\ruslan\\Documents\\домашка\\ОсійчукВолодимир\\NewsAggregator\\NewsAggregator.Infrastructure\\NewsAggregator.Infrastructure.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\ruslan\\Documents\\домашка\\ОсійчукВолодимир\\NewsAggregator\\NewsAggregator.Infrastructure\\NewsAggregator.Infrastructure.csproj",
+        "projectName": "NewsAggregator.Infrastructure",
+        "projectPath": "C:\\Users\\ruslan\\Documents\\домашка\\ОсійчукВолодимир\\NewsAggregator\\NewsAggregator.Infrastructure\\NewsAggregator.Infrastructure.csproj",
+        "packagesPath": "C:\\Users\\ruslan\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\ruslan\\Documents\\домашка\\ОсійчукВолодимир\\NewsAggregator\\NewsAggregator.Infrastructure\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\ruslan\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+        ],
+        "originalTargetFrameworks": [
+          "net9.0"
+        ],
+        "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net9.0": {
+            "targetAlias": "net9.0",
+            "projectReferences": {
+              "C:\\Users\\ruslan\\Documents\\домашка\\ОсійчукВолодимир\\NewsAggregator\\NewsAggregator.Application\\NewsAggregator.Application.csproj": {
+                "projectPath": "C:\\Users\\ruslan\\Documents\\домашка\\ОсійчукВолодимир\\NewsAggregator\\NewsAggregator.Application\\NewsAggregator.Application.csproj"
+              },
+              "C:\\Users\\ruslan\\Documents\\домашка\\ОсійчукВолодимир\\NewsAggregator\\NewsAggregator.Domain\\NewsAggregator.Domain.csproj": {
+                "projectPath": "C:\\Users\\ruslan\\Documents\\домашка\\ОсійчукВолодимир\\NewsAggregator\\NewsAggregator.Domain\\NewsAggregator.Domain.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "true",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        },
+        "SdkAnalysisLevel": "9.0.300"
+      },
+      "frameworks": {
+        "net9.0": {
+          "targetAlias": "net9.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
             "Microsoft.NETCore.App": {
               "privateAssets": "all"
             }

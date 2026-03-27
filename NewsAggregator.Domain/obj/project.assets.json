@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\ruslan\\Documents\\домашка\\ОсійчукВолодимир\\NewsAggregator.Domain\\NewsAggregator.Domain.csproj",
+      "projectUniqueName": "C:\\Users\\ruslan\\Documents\\домашка\\ОсійчукВолодимир\\NewsAggregator\\NewsAggregator.Domain\\NewsAggregator.Domain.csproj",
       "projectName": "NewsAggregator.Domain",
-      "projectPath": "C:\\Users\\ruslan\\Documents\\домашка\\ОсійчукВолодимир\\NewsAggregator.Domain\\NewsAggregator.Domain.csproj",
+      "projectPath": "C:\\Users\\ruslan\\Documents\\домашка\\ОсійчукВолодимир\\NewsAggregator\\NewsAggregator.Domain\\NewsAggregator.Domain.csproj",
       "packagesPath": "C:\\Users\\ruslan\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\ruslan\\Documents\\домашка\\ОсійчукВолодимир\\NewsAggregator.Domain\\obj\\",
+      "outputPath": "C:\\Users\\ruslan\\Documents\\домашка\\ОсійчукВолодимир\\NewsAggregator\\NewsAggregator.Domain\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\ruslan\\AppData\\Roaming\\NuGet\\NuGet.Config",
